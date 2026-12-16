@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Zando</title>
     <link rel="stylesheet" href="./zando.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link
@@ -13,7 +13,12 @@
 </head>
 <body>
     <header>
-        <div class="menu">
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="menu" aria-label="Primary navigation">
             <ul>
                 <li><a href="">women</a></li>
                 <li><a href="">men</a></li>
@@ -21,85 +26,94 @@
                 <li><a href="">kids</a></li>
                 <li><a href="">lifestyle</a></li>
             </ul>
-        </div>
+            <div class="mobile-search">
+                <div class="input-group">
+                    <input type="text" placeholder="Search" aria-label="Search">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                </div>
+            </div>
+        </nav>
         <div class="logo">
-            <img src="https://zandoshops.com/images/logos/ZANDO-NEW-LOGO-2025.png" alt="">
+            <img src="https://zandoshops.com/images/logos/ZANDO-NEW-LOGO-2025.png" alt="Zando Logo">
         </div>
         <div class="auth">
             <ul>
-                <li><a href=""><img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/flag/kh.jpg" alt=""></a></li>
-                <li><a href="">
+                <li><a href=""><img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/flag/kh.jpg" alt="Cambodia"></a></li>
+                <li class="search-item">
                     <div class="input-group">
-                        <input type="text" placeholder="Search">
-                        <i><i class="bi bi-search"></i></i>
+                        <input type="text" placeholder="Search" aria-label="Search">
+                        <i class="bi bi-search" aria-hidden="true"></i>
                     </div>
-                </a></li>
-                <li><a href=""><i class="bi bi-person"></i></a></li>
-                <li><a href=""><i class="bi bi-bell"></i></a></li>
-                <li><a href=""><i class="bi bi-cart"></i></a></li>
+                </li>
+                <li><a href="" aria-label="Account"><i class="bi bi-person"></i></a></li>
+                <li><a href="" aria-label="Notifications"><i class="bi bi-bell"></i></a></li>
+                <li><a href="" aria-label="Cart"><i class="bi bi-cart"></i></a></li>
             </ul>
         </div>
     </header>
+
     <div class="hero-section">
         <div class="swiper mySwiper">
-      <div class="swiper-wrapper">
-        <div class="swiper-slide">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Sale/Mini%20Sale/Voucher%2019th/PROMO_HeroBanner_ZANDO%20(1920%20X%20550)%20(2).jpg" alt="">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Sale/Mini%20Sale/Voucher%2019th/PROMO_HeroBanner_ZANDO%20(1920%20X%20550)%20(2).jpg" alt="Zando Promo Banner">
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Hero%20Banner%20-%20New%20Arrivals/Oct/New_Arrival_ZANDO(1920%20X%20550)(WOMEN).jpg" alt="Zando New Arrivals">
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
         </div>
-        <div class="swiper-slide">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Hero%20Banner%20-%20New%20Arrivals/Oct/New_Arrival_ZANDO(1920%20X%20550)(WOMEN).jpg" alt="">
-        </div>
-      </div>
-      <div class="swiper-button-next"></div>
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-pagination"></div>
     </div>
-    </div>
+
     <div class="brand">
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newZando_Web%20(32).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newZando_Web%20(32).png" alt="Zando">
         </div>
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newTen11_Web%20(31).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newTen11_Web%20(31).png" alt="TEN11">
         </div>
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/new%20Gatoni_Web%20(29).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/new%20Gatoni_Web%20(29).png" alt="Gatoni">
         </div>
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newTagSpace_Web%20(27).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newTagSpace_Web%20(27).png" alt="Tag Space">
         </div>
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/new361_Web%20(29).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/new361_Web%20(29).png" alt="361">
         </div>
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newRoutine_Web%20(31).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newRoutine_Web%20(31).png" alt="Routine">
         </div>
         <div class="img">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newPomelo_Web%20(32).png" alt="">
+            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/New%20asset%20for%20updated%20size/brand%20icons'/newPomelo_Web%20(32).png" alt="Pomelo">
         </div>
     </div>
+
     <div class="hero-section hero-section2">
         <div class="swiper mySwiper">
-      <div class="swiper-wrapper">
-        <div class="swiper-slide">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Collection%20Slider/oct/Routine_App_Banner_Zando(1920x400)%20(2).png   " alt="">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Collection%20Slider/oct/Routine_App_Banner_Zando(1920x400)%20(2).png" alt="Routine Collection Banner">
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Collection%20Slider/oct/Ten11%20Resort26_Banner_(1920x400)%20(3).jpg" alt="TEN11 Resort Collection Banner">
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
         </div>
-        <div class="swiper-slide">
-            <img src="https://zand.sgp1.cdn.digitaloceanspaces.com/catalog/banner/2026/ZANDO%20New%20Version/Collection%20Slider/oct/Ten11%20Resort26_Banner_(1920x400)%20(3).jpg" alt="">
-        </div>
-      </div>
-      <div class="swiper-button-next"></div>
-      <div class="swiper-button-prev"></div>
-      <div class="swiper-pagination"></div>
-    </div>
     </div>
 
     <h1 class="section-text">Wear the Trend</h1>
     <div class="section-cart">
         <div class="cart">
             <div class="img">
-                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0311-cr-450x672.jpg" alt="">
-                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0317-cr-450x672.jpg" alt="">
+                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0311-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse">
+                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0317-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse alternate view">
             </div>
             <div class="info-cart">
                 <div class="title">
@@ -112,8 +126,8 @@
         </div>
         <div class="cart">
             <div class="img">
-                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/22226052379/PTAK0107-cr-450x672.jpg" alt="">
-                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/22226052379/PTAK0104-cr-450x672.jpg" alt="">
+                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/22226052379/PTAK0107-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse">
+                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/22226052379/PTAK0104-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse alternate view">
             </div>
             <div class="info-cart">
                 <div class="title">
@@ -126,8 +140,8 @@
         </div>
         <div class="cart">
             <div class="img">
-                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0311-cr-450x672.jpg" alt="">
-                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0317-cr-450x672.jpg" alt="">
+                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0311-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse">
+                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-08/22226052378/STU_0317-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse alternate view">
             </div>
             <div class="info-cart">
                 <div class="title">
@@ -140,8 +154,8 @@
         </div>
         <div class="cart">
             <div class="img">
-                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042866/STU_5601-cr-450x672.jpg" alt="">
-                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042866/STU_5604-cr-450x672.jpg" alt="">
+                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042866/STU_5601-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse">
+                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042866/STU_5604-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse alternate view">
             </div>
             <div class="info-cart">
                 <div class="title">
@@ -154,8 +168,8 @@
         </div>
         <div class="cart">
             <div class="img">
-               <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042872/STU_1707-cr-450x672.jpg" alt="">
-                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042872/STU_1711-cr-450x672.jpg" alt="">
+                <img class="img-front" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042872/STU_1707-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse">
+                <img class="img-hover" src="https://zand.sgp1.cdn.digitaloceanspaces.com/cache/catalog/products/2026-09/12226042872/STU_1711-cr-450x672.jpg" alt="Eyelet Lace Ruffle Crop Blouse alternate view">
             </div>
             <div class="info-cart">
                 <div class="title">
@@ -166,28 +180,66 @@
                 <p class="price">$9.07 <span>$12.95</span></p>
             </div>
         </div>
-        
     </div>
-</body>
- <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 
-    <!-- Initialize Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
     <script>
-      var swiper = new Swiper('.mySwiper', {
-        spaceBetween: 30,
-        centeredSlides: true,
-        autoplay: {
-          delay: 2500,
-          disableOnInteraction: false,
-        },
-        pagination: {
-          el: '.swiper-pagination',
-          clickable: true,
-        },
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },
+      document.querySelectorAll('.mySwiper').forEach(function (swiperEl) {
+        if (typeof Swiper !== 'undefined') {
+          new Swiper(swiperEl, {
+            spaceBetween: 30,
+            centeredSlides: true,
+            autoplay: {
+              delay: 2500,
+              disableOnInteraction: false,
+            },
+            pagination: {
+              el: swiperEl.querySelector('.swiper-pagination'),
+              clickable: true,
+            },
+            navigation: {
+              nextEl: swiperEl.querySelector('.swiper-button-next'),
+              prevEl: swiperEl.querySelector('.swiper-button-prev'),
+            },
+          });
+        }
       });
+
+      (function () {
+        var menuToggle = document.querySelector('.menu-toggle');
+        var menu = document.querySelector('header .menu');
+        if (!menuToggle || !menu) return;
+
+        function closeMenu() {
+          menu.classList.remove('active');
+          menuToggle.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+
+        menuToggle.addEventListener('click', function () {
+          var isOpen = menu.classList.toggle('active');
+          menuToggle.classList.toggle('open', isOpen);
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        document.addEventListener('click', function (e) {
+          if (menu.classList.contains('active') && !menu.contains(e.target) && !menuToggle.contains(e.target)) {
+            closeMenu();
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && menu.classList.contains('active')) {
+            closeMenu();
+          }
+        });
+
+        window.addEventListener('resize', function () {
+          if (window.innerWidth > 768 && menu.classList.contains('active')) {
+            closeMenu();
+          }
+        });
+      })();
     </script>
+</body>
 </html>
